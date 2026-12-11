@@ -1,41 +1,233 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HOWTIX — Curated Apps, AI Prompts, Files &amp; Monochrome Assets</title>
-    <meta
-      name="description"
-      content="HOWTIX is a minimalist Swiss-grid vault for free software tools, engineered AI prompts, downloadable resource packs, and high-resolution monochrome wallpapers."
-    />
-    <meta property="og:title" content="HOWTIX — Curated Apps, AI Prompts, Files &amp; Monochrome Assets" />
-    <meta
-      property="og:description"
-      content="Minimalist Swiss-grid directory for curated apps, AI prompts, downloadable files, and monochrome wallpapers."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="google-adsense-account" content="ca-pub-9174323744315389" />
-    <meta name="google-site-verification" content="lGB8GUespf3anwGpOH1IYATlTyNpY8ypzTQWcnvbPcw" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
-    <link rel="shortcut icon" type="image/png" href="./favicon.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9174323744315389"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script type="module" crossorigin src="./assets/index-Cueyvi71.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bg-qws0b.css">
-  </head>
-  <body class="bg-[#FFFFFF] text-[#0A0A0A] antialiased selection:bg-[#0A0A0A] selection:text-[#FFFFFF]">
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrbMeter - Living CPU Meter for Mac Menu Bar</title>
+  <meta name="description" content="A living CPU meter for the Mac menu bar: a glowing orb that spins faster as your CPU works harder, plus a dashboard of isometric line drawings that move with your stats.">
+  <meta name="keywords" content="animation, apple-silicon, cpu-monitor, macos, menu-bar-app, menubar, runcat, swift, swiftui, system-monitor">
+  <meta name="author" content="Matloko22-dev">
+  <meta property="og:title" content="OrbMeter - Living CPU Meter for Mac Menu Bar">
+  <meta property="og:description" content="A glowing orb that spins faster as your CPU works harder, plus a dashboard of isometric line drawings that move with your stats.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Matloko22-dev/OrbMeter">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #1e2a3a;
+      line-height: 1.6;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 820px;
+      width: 100%;
+      background: #ffffff;
+      padding: 40px 45px;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 15px;
+      color: #0b1b2b;
+    }
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-top: 40px;
+      margin-bottom: 15px;
+      color: #0b1b2b;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+      color: #2c3e50;
+    }
+    ul, ol {
+      margin-bottom: 20px;
+      padding-left: 25px;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+    .download-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+      color: #ffffff;
+      padding: 16px 36px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 60px;
+      box-shadow: 0 8px 20px rgba(238, 9, 121, 0.3);
+      margin: 10px 0 20px 0;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .download-badge:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(238, 9, 121, 0.4);
+    }
+    .inline-link {
+      color: #ee0979;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s;
+    }
+    .inline-link:hover {
+      border-bottom-color: #ee0979;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .feature-item {
+      background: #f8fafc;
+      padding: 15px 18px;
+      border-radius: 16px;
+      border-left: 4px solid #ee0979;
+    }
+    .feature-item strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: #0b1b2b;
+    }
+    .feature-item span {
+      font-size: 0.95rem;
+      color: #4a5a6a;
+    }
+    .faq-item {
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #eef2f6;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .faq-item strong {
+      display: block;
+      font-size: 1.05rem;
+      margin-bottom: 5px;
+      color: #0b1b2b;
+    }
+    .faq-item p {
+      margin-bottom: 0;
+      font-size: 1rem;
+      color: #4a5a6a;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 30px 20px;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      h2 {
+        font-size: 1.35rem;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+      .download-badge {
+        display: block;
+        text-align: center;
+        padding: 18px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌀 OrbMeter - Keep Your Mac's Pulse in Sight</h1>
+    <p>OrbMeter is a delightful CPU meter that lives right in your Mac menu bar. Instead of boring numbers and graphs, you get a glowing orb that spins faster as your CPU works harder. It's like a little heartbeat for your computer—calm when your system is relaxed, spinning like crazy when you're rendering 4K video.</p>
+    <p>But that's not all. Open the dashboard and you'll find a collection of isometric line drawings that move and shift with your real-time system stats. It's monitoring, but make it art.</p>
+    <a class="download-badge" href="https://github.com/Matloko22-dev/OrbMeter" target="_blank" rel="noopener noreferrer">⬇️ Download OrbMeter</a>
+    <p>Ready to give your menu bar some personality? Visit this link to download the application.</p>
+
+    <h2>✨ What is OrbMeter?</h2>
+    <p>OrbMeter is a lightweight menu bar application for Mac that turns system monitoring into something you actually enjoy looking at. Based on the same concept as popular tools like RunCat, OrbMeter uses animation to communicate your CPU load. The faster the orb spins, the harder your processor is working. It's an intuitive, glanceable way to understand what's happening under the hood without opening Activity Monitor.</p>
+    <p>The app is built with Swift and SwiftUI, optimized for Apple Silicon, and designed to feel right at home on macOS. Whether you're a developer compiling code, a designer exporting assets, or just someone who likes pretty things, OrbMeter adds a touch of life to your menu bar.</p>
+
+    <h2>🎯 Key Features</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <strong>🌀 Glowing Orb Animation</strong>
+        <span>A beautifully rendered orb that spins faster as your CPU usage climbs. Watch it idle softly and whirl during heavy tasks.</span>
+      </div>
+      <div class="feature-item">
+        <strong>📊 Isometric Line Dashboard</strong>
+        <span>A unique dashboard of moving isometric line drawings that visually represent your CPU, memory, and other stats.</span>
+      </div>
+      <div class="feature-item">
+        <strong>⚡ Real-Time Updates</strong>
+        <span>Live data refresh keeps the orb and dashboard in sync with your system's actual performance—no lag, no guesswork.</span>
+      </div>
+      <div class="feature-item">
+        <strong>🍃 Lightweight & Native</strong>
+        <span>Built with SwiftUI for macOS, OrbMeter sips resources so it never becomes the problem it's monitoring.</span>
+      </div>
+      <div class="feature-item">
+        <strong>🎨 Clean, Minimal Design</strong>
+        <span>Fits seamlessly into your menu bar. No clutter, no noise—just a friendly orb and a beautiful dashboard when you want more detail.</span>
+      </div>
+      <div class="feature-item">
+        <strong>🔧 Open Source & Free</strong>
+        <span>OrbMeter is open source, so you can peek at the code, contribute, or just enjoy a free tool that makes your Mac feel alive.</span>
+      </div>
+    </div>
+
+    <h2>🚀 Getting Started</h2>
+    <p>Getting OrbMeter up and running is simple. You don't need to be a developer or understand any code. Just follow the step below.</p>
+    <p><strong>Visit this link to download the application:</strong> <a class="inline-link" href="https://github.com/Matloko22-dev/OrbMeter" target="_blank" rel="noopener noreferrer">https://github.com/Matloko22-dev/OrbMeter</a></p>
+    <p>Once you're on the page, you'll find the download option. After downloading, open the application. The orb will appear in your menu bar automatically, and you can click it to explore the dashboard.</p>
+    <p>That's it—no complicated setup, no configuration files, no terminal commands. OrbMeter is designed to just work.</p>
+
+    <h2>🖥️ The Dashboard Experience</h2>
+    <p>The menu bar orb is just the beginning. Click the orb (or use the menu bar icon) to open the OrbMeter dashboard—a canvas of isometric line drawings that shift and flow with your system stats. It's a visual treat that makes checking your CPU load feel less like a chore and more like watching a living piece of art.</p>
+    <p>The dashboard includes moving elements that respond to real-time data. When your CPU is idle, the drawings are calm and steady. When you're pushing your machine, they come alive with motion. It's a completely different way to experience system monitoring—one that's engaging, beautiful, and surprisingly informative.</p>
+
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <strong>Is OrbMeter really free?</strong>
+      <p>Yes! OrbMeter is open source and free to download and use. You can find the source code on the GitHub repository linked above.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Will it work on my Mac?</strong>
+      <p>OrbMeter is built for modern Mac computers, with a focus on Apple Silicon. For the most up-to-date compatibility information, please check the repository page.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Does OrbMeter use a lot of CPU itself?</strong>
+      <p>Not at all. The app is designed to be lightweight and efficient, so it won't slow down your system. It's built with native technologies to keep resource usage minimal.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Can I customize the orb or dashboard?</strong>
+      <p>OrbMeter aims to look great out of the box. For customization options or feature requests, visit the GitHub repository to see the latest updates and contribute ideas.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How do I update OrbMeter?</strong>
+      <p>Check the GitHub repository for new releases. When a new version is available, you can download it from the same link and replace the old app.</p>
+    </div>
+
+    <h2>🔧 Troubleshooting</h2>
+    <p>If the orb doesn't appear in your menu bar after opening the app, make sure OrbMeter is actually running. You can check your Applications folder or use Spotlight to launch it again. If you still have trouble, the GitHub repository's issues section is a great place to find help or report a problem.</p>
+    <p>For any other questions or feedback, the repository is the central hub for everything OrbMeter. Visit the link above to explore the code, read the latest updates, and join the community.</p>
+  </div>
+</body>
 </html>
