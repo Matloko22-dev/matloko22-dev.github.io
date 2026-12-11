@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:31:03.331Z",
+  "updatedAt": "2026-12-11T19:31:04.853Z",
   "items": [
     {
       "id": "monolith-focus",
@@ -35,41 +35,6 @@
       "views": 0,
       "featured": true,
       "createdAt": "2026-12-09"
-    },
-    {
-      "id": "swiss-grid-system-kit",
-      "category": "files",
-      "title": "Swiss Grid Editorial Kit",
-      "summary": "12-column layout specs, modular typographic scales, and vector alignment guides.",
-      "description": "A complete starter package containing responsive 1440px Swiss grid specifications, CSS variable tokens, Plus Jakarta Sans and JetBrains Mono pairing ratios, and printable millimeter layout sheets for editorial web and print projects.",
-      "downloadUrl": "./downloads/swiss-grid-editorial-kit.json",
-      "meta": {
-        "fileType": "JSON / KIT",
-        "size": "18.4 KB",
-        "version": "v3.0",
-        "license": "CC0 Public Domain"
-      },
-      "views": 0,
-      "featured": true,
-      "createdAt": "2026-12-07"
-    },
-    {
-      "id": "kinetic-contour-5k",
-      "category": "images",
-      "title": "Kinetic Topographic Contours",
-      "summary": "Ultra-wide 16:9 monochrome topographic contour wallpaper for desktop displays.",
-      "description": "Precision-rendered pure black and white contour ridges designed for distraction-free desktop setups, studio monitors, and minimalist presentation backdrops.",
-      "imageUrl": "./src/assets/images/wallpaper_kinetic_waves_1797006041481.jpg",
-      "downloadUrl": "./src/assets/images/wallpaper_kinetic_waves_1797006041481.jpg",
-      "meta": {
-        "resolution": "5120 × 2880",
-        "aspectRatio": "16:9",
-        "format": "JPG",
-        "size": "4.2 MB"
-      },
-      "views": 0,
-      "featured": true,
-      "createdAt": "2026-12-06"
     }
   ]
 }
