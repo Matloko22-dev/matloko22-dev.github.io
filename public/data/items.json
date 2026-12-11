@@ -1,0 +1,128 @@
+{
+  "updatedAt": "2026-12-11T18:58:01.230Z",
+  "items": [
+    {
+      "id": "monolith-focus",
+      "category": "apps",
+      "title": "Monolith Focus",
+      "summary": "Zero-distraction Swiss typographic Pomodoro timer and deep-work session tracker.",
+      "description": "Monolith Focus strips away gamified clutter in favor of pure monochrome focus intervals. Built for designers, engineers, and writers who want a lightweight menu-bar utility with keyboard-first shortcuts, crisp tabular timers, and offline session logs.",
+      "imageUrl": "./src/assets/images/app_monolith_preview_1797006043206.jpg",
+      "downloadUrl": "./downloads/monolith-focus-v2.4.1-spec.txt",
+      "meta": {
+        "version": "v2.4.1",
+        "size": "14.2 MB",
+        "platform": "macOS / Windows",
+        "license": "Freeware"
+      },
+      "views": 0,
+      "featured": true,
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": "gridsnap-studio",
+      "category": "apps",
+      "title": "GridSnap Studio",
+      "summary": "Precision screen ruler, baseline grid overlay, and monochrome screenshot annotator.",
+      "description": "Overlay custom 12-column Swiss grids and baseline guides directly over any desktop window. Measure pixel spacing, inspect alignment ratios in real time, and export clean black-and-white annotated frames ready for documentation or client reviews.",
+      "imageUrl": "./src/assets/images/app_gridsnap_preview_1797006042239.jpg",
+      "downloadUrl": "./downloads/gridsnap-studio-v1.8.0-spec.txt",
+      "meta": {
+        "version": "v1.8.0",
+        "size": "22.6 MB",
+        "platform": "macOS / Linux",
+        "license": "MIT Open Source"
+      },
+      "views": 0,
+      "featured": true,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": "obsidian-grid-monolith",
+      "category": "prompts",
+      "title": "Obsidian Monolith Grid Sculpture",
+      "summary": "High-contrast studio still-life prompt on an engraved Swiss aluminum grid plinth.",
+      "description": "Designed for editorial hero visuals and product studies. Combines interlocking matte obsidian and raw plaster forms against a calibrated grid pedestal with controlled directional rim lighting.",
+      "imageUrl": "./src/assets/images/prompt_editorial_sculpture_1797006043736.jpg",
+      "promptText": "Stark studio still-life photography of an interlocking matte black obsidian and raw white plaster geometric monolith sculpture centered on an engraved anodized aluminum Swiss grid plinth, crisp directional key light, deep void backdrop, high-fashion exhibition catalog aesthetic, medium format monochrome --ar 4:3",
+      "meta": {
+        "model": "Midjourney v6 / Imagen 3",
+        "aspectRatio": "4:3",
+        "format": "Studio Editorial"
+      },
+      "views": 0,
+      "featured": false,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": "swiss-grid-system-kit",
+      "category": "files",
+      "title": "Swiss Grid Editorial Kit",
+      "summary": "12-column layout specs, modular typographic scales, and vector alignment guides.",
+      "description": "A complete starter package containing responsive 1440px Swiss grid specifications, CSS variable tokens, Plus Jakarta Sans and JetBrains Mono pairing ratios, and printable millimeter layout sheets for editorial web and print projects.",
+      "downloadUrl": "./downloads/swiss-grid-editorial-kit.json",
+      "meta": {
+        "fileType": "JSON / KIT",
+        "size": "18.4 KB",
+        "version": "v3.0",
+        "license": "CC0 Public Domain"
+      },
+      "views": 0,
+      "featured": true,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": "silver-gelatin-lut-pack",
+      "category": "files",
+      "title": "Silver Gelatin Monochrome LUTs",
+      "summary": "Eight calibrated black-and-white tonal curve presets for film and still grading.",
+      "description": "Includes custom .CUBE lookup presets inspired by Kodak Tri-X 400, Ilford HP5, and high-contrast architectural monochrome prints. Compatible with DaVinci Resolve, Premiere Pro, Final Cut, and Adobe Camera Raw.",
+      "downloadUrl": "./downloads/silver-gelatin-tri-x-400.cube",
+      "meta": {
+        "fileType": "CUBE LUT",
+        "size": "4.8 KB",
+        "version": "v1.2",
+        "license": "Royalty Free"
+      },
+      "views": 0,
+      "featured": false,
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "kinetic-contour-5k",
+      "category": "images",
+      "title": "Kinetic Topographic Contours",
+      "summary": "Ultra-wide 16:9 monochrome topographic contour wallpaper for desktop displays.",
+      "description": "Precision-rendered pure black and white contour ridges designed for distraction-free desktop setups, studio monitors, and minimalist presentation backdrops.",
+      "imageUrl": "./src/assets/images/wallpaper_kinetic_waves_1797006041481.jpg",
+      "downloadUrl": "./src/assets/images/wallpaper_kinetic_waves_1797006041481.jpg",
+      "meta": {
+        "resolution": "5120 × 2880",
+        "aspectRatio": "16:9",
+        "format": "JPG",
+        "size": "4.2 MB"
+      },
+      "views": 0,
+      "featured": true,
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "concrete-ribs-vertical",
+      "category": "images",
+      "title": "Architectural Concrete Ribs",
+      "summary": "High-contrast silver-gelatin vertical architectural study for mobile and posters.",
+      "description": "Curved brutalist concrete structural ribs receding into deep shadow. Optimized for OLED mobile lock screens, vertical editorial layouts, and monochrome print framing.",
+      "imageUrl": "./src/assets/images/wallpaper_concrete_ribs_1797006040044.jpg",
+      "downloadUrl": "./src/assets/images/wallpaper_concrete_ribs_1797006040044.jpg",
+      "meta": {
+        "resolution": "3000 × 4000",
+        "aspectRatio": "3:4",
+        "format": "JPG",
+        "size": "3.6 MB"
+      },
+      "views": 0,
+      "featured": false,
+      "createdAt": "2026-12-03"
+    }
+  ]
+}
