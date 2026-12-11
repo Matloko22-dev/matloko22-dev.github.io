@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:58:03.234Z",
+  "updatedAt": "2026-12-11T18:58:06.941Z",
   "items": [
     {
       "id": "obsidian-grid-monolith",
@@ -17,41 +17,6 @@
       "views": 0,
       "featured": false,
       "createdAt": "2026-12-02"
-    },
-    {
-      "id": "silver-gelatin-lut-pack",
-      "category": "files",
-      "title": "Silver Gelatin Monochrome LUTs",
-      "summary": "Eight calibrated black-and-white tonal curve presets for film and still grading.",
-      "description": "Includes custom .CUBE lookup presets inspired by Kodak Tri-X 400, Ilford HP5, and high-contrast architectural monochrome prints. Compatible with DaVinci Resolve, Premiere Pro, Final Cut, and Adobe Camera Raw.",
-      "downloadUrl": "./downloads/silver-gelatin-tri-x-400.cube",
-      "meta": {
-        "fileType": "CUBE LUT",
-        "size": "4.8 KB",
-        "version": "v1.2",
-        "license": "Royalty Free"
-      },
-      "views": 0,
-      "featured": false,
-      "createdAt": "2026-11-29"
-    },
-    {
-      "id": "concrete-ribs-vertical",
-      "category": "images",
-      "title": "Architectural Concrete Ribs",
-      "summary": "High-contrast silver-gelatin vertical architectural study for mobile and posters.",
-      "description": "Curved brutalist concrete structural ribs receding into deep shadow. Optimized for OLED mobile lock screens, vertical editorial layouts, and monochrome print framing.",
-      "imageUrl": "./src/assets/images/wallpaper_concrete_ribs_1797006040044.jpg",
-      "downloadUrl": "./src/assets/images/wallpaper_concrete_ribs_1797006040044.jpg",
-      "meta": {
-        "resolution": "3000 × 4000",
-        "aspectRatio": "3:4",
-        "format": "JPG",
-        "size": "3.6 MB"
-      },
-      "views": 0,
-      "featured": false,
-      "createdAt": "2026-12-03"
     }
   ]
 }
